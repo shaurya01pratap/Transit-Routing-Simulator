@@ -1,0 +1,15 @@
+# Compiled binaries
+transit_sim
+transit_sim.exe
+
+# Build artifacts
+*.o
+*.obj
+
+# VS / MSVC
+.vs/
+*.vcxproj
+*.sln
+
+# macOS
+.DS_Store
